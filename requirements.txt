@@ -7,4 +7,4 @@ shap
 google-genai
 python-dotenv
 streamlit
-plotlygit
+plotly
