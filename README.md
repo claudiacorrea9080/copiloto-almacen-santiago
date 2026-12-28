@@ -1,4 +1,5 @@
 # copiloto-almacen-santiago# 🛒 Copiloto IA para Almacenes — Santiago de Chile
+🔗 **[Probar la App en Vivo (Streamlit Cloud)](https://copiloto-almacen-santiago-ctfpvheagkbiaer8ptsmaj.streamlit.app)**
 
 Sistema integral de analítica predictiva e inteligencia artificial diseñado para ayudar a un almacén de barrio en Santiago a **optimizar su inventario, evitar quiebres de stock y liberar capital inmovilizado**.
 

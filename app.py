@@ -69,8 +69,8 @@ if seccion == "📊 Resumen del Negocio":
     criticos = int(df_resumen["estado"].str.contains("CRÍTICO").sum())
 
     c1, c2, c3 = st.columns(3)
-    c1.metric("Venta Anual (2025)", f"${venta_total:,.0f} CLP".replace(",", "."))
-    c2.metric("Margen Bruto Anual", f"${margen_total:,.0f} CLP".replace(",", "."))
+    c1.metric("Venta Anual 2025 (CLP)", f"${venta_total:,.0f}".replace(",", "."))
+    c2.metric("Margen Bruto Anual (CLP)", f"${margen_total:,.0f}".replace(",", "."))
     c3.metric("Productos en Riesgo Crítico", f"{criticos} productos")
 
     st.divider()
